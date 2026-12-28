@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hop-vvs.github.io/sitemap.xml
